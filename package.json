@@ -3,6 +3,21 @@
   "version": "0.1.0",
   "description": "Lint MCP tool definitions and test assertions with Oxlint and ESLint",
   "license": "MIT",
+  "homepage": "https://github.com/hashi-yu/oxlint-plugin-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hashi-yu/oxlint-plugin-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hashi-yu/oxlint-plugin-mcp/issues"
+  },
+  "keywords": [
+    "oxlint",
+    "eslint",
+    "mcp",
+    "model-context-protocol",
+    "linter"
+  ],
   "type": "module",
   "exports": {
     ".": {
